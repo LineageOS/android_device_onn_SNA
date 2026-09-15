@@ -9,3 +9,17 @@ prebuilt_etc {
     sub_dir: "init/hw",
     soc_specific: true,
 }
+
+prebuilt_etc {
+    name: "init.SNA.usb.rc",
+    src: "init.SNA.usb.rc",
+    sub_dir: "init",
+    device_specific: true,
+}
+
+prebuilt_etc {
+    name: "init.recovery.SNA.rc",
+    src: "init.recovery.SNA.rc",
+    sub_dir: "init",
+    recovery: true,
+}
