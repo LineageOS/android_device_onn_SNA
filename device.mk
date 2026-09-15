@@ -9,7 +9,9 @@ PRODUCT_PACKAGES += \
 
 ## Init
 PRODUCT_PACKAGES += \
-    init.amlogic.wifi_buildin.rc
+    init.amlogic.wifi_buildin.rc \
+    init.SNA.usb.rc \
+    init.recovery.SNA.rc
 
 ## Keylayout (IR)
 PRODUCT_COPY_FILES += \
