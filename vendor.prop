@@ -24,6 +24,9 @@ ro.vendor.nrdp.modelgroup=REFPLUSSNA4K905X4GTVSTB
 ro.vendor.nrdp.oemmodel=onn_onn. Streaming Device 4K pro
 ro.vendor.nrdp.validation=ninja_10
 
+## Recovery
+ro.minui.blacklist_input_devices=cec_input,ir_keypad_common,adc_keypad
+
 ## SOC
 ro.soc.model=AMLS905X4
 
