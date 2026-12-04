@@ -29,6 +29,11 @@ vendor/etc/init/dvb.rc
 vendor/lib/firmware/video/video_ucode.bin
 vendor/lib/firmware/aucpu_fw.bin
 
+## HDCP
+oem/etc/firmware/firmware.le:odm/etc/firmware/firmware.le
+vendor/bin/hdcp_tx22
+vendor/etc/init/hdcp_tx22.rc
+
 ## Netflix
 product/etc/sysconfig/netflix.xml
 vendor/etc/permissions/droidlogic.software.netflix.xml
