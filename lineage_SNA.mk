@@ -16,15 +16,15 @@ $(call inherit-product, vendor/lineage/config/common_full_tv.mk)
 $(call inherit-product, $(LOCAL_PATH)/device.mk)
 
 ## Device identifier. This must come after all inclusions
-PRODUCT_BRAND := Amlogic
-PRODUCT_DEVICE := ohm
-PRODUCT_ATV_CLIENTID_BASE := ATV00100021
-PRODUCT_GMS_CLIENTID_BASE := android-droid-tv
-PRODUCT_MANUFACTURER := Amlogic
-PRODUCT_MODEL := ADT-4
-PRODUCT_NAME := lineage_ohm
+PRODUCT_BRAND := onn
+PRODUCT_DEVICE := SNA
+PRODUCT_ATV_CLIENTID_BASE := ATV0010002310002007
+PRODUCT_GMS_CLIENTID_BASE := android-onn-tv
+PRODUCT_MANUFACTURER := onn
+PRODUCT_MODEL := onn. Streaming Device 4K pro
+PRODUCT_NAME := lineage_SNA
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="jarvis-user 14 URO4.260304.092 16202347 release-keys" \
     BuildFingerprint=onn/jarvis/SNA:14/URO4.260304.092/16202347:user/release-keys \
-    SystemName=ohm
+    SystemName=jarvis

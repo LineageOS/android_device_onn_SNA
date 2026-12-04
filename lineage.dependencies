@@ -4,8 +4,8 @@
     "target_path": "device/amlogic/ne-common"
   },
   {
-    "repository": "android_kernel_amlogic_ohm-build",
-    "target_path": "kernel/platform/kernel-5.15/vendor/amlogic/ohm-build"
+    "repository": "android_kernel_onn_SNA-build",
+    "target_path": "kernel/platform/kernel-5.15/vendor/onn/SNA-build"
   },
   {
     "repository": "android_kernel_amlogic_qca6174-driver",
