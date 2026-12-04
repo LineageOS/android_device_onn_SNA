@@ -35,6 +35,7 @@ vendor/lib/firmware/aucpu_fw.bin
 ## Google TV
 product/etc/permissions/com.google.android.apps.mediashell.vp9_mirror.xml
 product/etc/permissions/com.google.android.tv.photos_video_plane.JPEG.xml
+product/etc/sysconfig/google_refplus.xml
 vendor/etc/permissions/android.software.farfield.xml
 vendor/etc/permissions/com.google.android.feature.fastpair.xml
 vendor/etc/permissions/com.google.android.tv.photos_video_plane.JPEG.xml
