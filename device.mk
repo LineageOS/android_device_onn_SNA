@@ -7,6 +7,10 @@
 PRODUCT_PACKAGES += \
     BluetoothOverlayTarget
 
+## Camera
+PRODUCT_COPY_FILES += \
+    frameworks/native/data/etc/android.hardware.camera.external.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.external.xml
+
 ## Init
 PRODUCT_PACKAGES += \
     init.amlogic.wifi_buildin.rc \
