@@ -40,7 +40,7 @@ key 115   VOLUME_UP
 key 114   VOLUME_DOWN
 key 104   VOLUME_UP
 key 109   VOLUME_DOWN
-key 212   CAMERA
+key 212   POWER
 
 #key 16    Q
 #key 17    W
@@ -120,4 +120,4 @@ key 133   INFO
 key 135   CAPTIONS
 key 136   MEDIA_AUDIO_TRACK
 #key 137   TV_SWITCH
-key 600    PAIRING
+key 213    PAIRING WAKE
