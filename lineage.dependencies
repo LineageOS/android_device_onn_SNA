@@ -8,7 +8,11 @@
     "target_path": "kernel/platform/kernel-5.15/vendor/onn/SNA-build"
   },
   {
-    "repository": "android_kernel_amlogic_qca6174-driver",
-    "target_path": "kernel/platform/kernel-5.15/vendor/amlogic/qca6174-driver"
+    "repository": "android_kernel_amlogic_realtek-drivers_8852bs",
+    "target_path": "kernel/platform/kernel-5.15/vendor/amlogic/realtek-drivers/8852bs"
+  },
+  {
+    "repository": "android_hardware_realtek",
+    "target_path": "hardware/realtek"
   }
 ]
