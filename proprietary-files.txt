@@ -45,6 +45,11 @@ oem/etc/firmware/firmware.le:odm/etc/firmware/firmware.le
 vendor/bin/hdcp_tx22
 vendor/etc/init/hdcp_tx22.rc
 
+## Lights
+vendor/bin/hw/lights_sna
+vendor/etc/init/lights_sna.rc
+vendor/etc/vintf/manifest/lights_sna.xml
+
 ## Netflix
 product/etc/permissions/nrdp.xml
 product/etc/sysconfig/netflix.xml

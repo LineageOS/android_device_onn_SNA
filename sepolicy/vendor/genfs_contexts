@@ -1,0 +1,2 @@
+genfscon sysfs /class/gpio_keypad/table          u:object_r:sysfs_gpio_keypad:s0
+genfscon sysfs /class/sk9822_led/led_ctrl        u:object_r:sysfs_status_led:s0
