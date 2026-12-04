@@ -1,3 +1,3 @@
-# Firmware - from Amlogic/ohm/ohm:14/UKG3.250513.001/phh06150144:userdebug/test-keys - (factory image).
+# Firmware - from onn/jarvis/SNA:14/URO4.260304.092/16202347:user/release-keys - (OTA payload).
 
-bootloader.img;AB|6bcaf7bab5aab0335fe2ed64df56d7028ee22956
+bootloader.img;AB|de83292f3298de44f3f0072f79dc2eb972360c62

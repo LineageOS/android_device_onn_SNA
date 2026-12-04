@@ -3,6 +3,10 @@ bluetooth.device.default_name=onn. Streaming Device 4K pro
 bluetooth.profile.hfp.ag.enabled=false
 bluetooth.profile.opp.enabled=false
 bluetooth.profile.pbap.server.enabled=false
+persist.vendor.bluetooth.prefferedrole=master
+persist.vendor.bluetooth.rtkcoex=true
+persist.vendor.rtkbt.bdaddr_path=none
+persist.vendor.rtkbtadvdisable=false
 
 ## FRP
 ro.frp.pst=/dev/block/by-name/frp
@@ -20,4 +24,4 @@ ro.vendor.nrdp.validation=ninja_10
 ro.soc.model=AMLS905X4
 
 ## Wi-Fi
-vendor.wifi_name=qca
+vendor.wifi_name=rtl8852bs

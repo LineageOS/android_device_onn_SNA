@@ -4,4 +4,4 @@
 ##
 
 on boot
-    insmod /vendor/lib/modules/wlan_6174.ko country_code=CN
+    insmod /vendor/lib/modules/8852bs.ko ifname=wlan0 if2name=p2p0
