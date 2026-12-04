@@ -1,0 +1,10 @@
+# Boot-complete and quiescent-boot state for the boot breathing effect
+get_prop(hal_light_default, boot_status_prop)
+get_prop(hal_light_default, bootloader_prop)
+
+# HDMI authentication state
+allow hal_light_default sysfs_aml_media:dir search;
+allow hal_light_default sysfs_aml_media:file r_file_perms;
+
+# Microphone mute switch state
+allow hal_light_default sysfs_gpio_keypad:file r_file_perms;
