@@ -17,6 +17,9 @@ vendor/lib/libbt-vendor_rtl.so:vendor/lib/libbt-vendor.so;FIX_SONAME
 vendor/etc/mesondisplay.cfg
 vendor/etc/mesondisplay.cfg:recovery/root/system/etc/mesondisplay.cfg
 
+## Camera
+vendor/etc/permissions/android.hardware.camera.external.xml
+
 ## DRM
 vendor/lib/libamavutils.so
 vendor/lib/liboemcrypto.so
@@ -29,6 +32,13 @@ vendor/etc/init/dvb.rc
 vendor/lib/firmware/video/video_ucode.bin
 vendor/lib/firmware/aucpu_fw.bin
 
+## Google TV
+product/etc/permissions/com.google.android.apps.mediashell.vp9_mirror.xml
+product/etc/permissions/com.google.android.tv.photos_video_plane.JPEG.xml
+vendor/etc/permissions/android.software.farfield.xml
+vendor/etc/permissions/com.google.android.feature.fastpair.xml
+vendor/etc/permissions/com.google.android.tv.photos_video_plane.JPEG.xml
+
 ## HDCP
 oem/etc/firmware/firmware.le:odm/etc/firmware/firmware.le
 vendor/bin/hdcp_tx22
@@ -40,6 +50,7 @@ vendor/etc/init/lights_sna.rc
 vendor/etc/vintf/manifest/lights_sna.xml
 
 ## Netflix
+product/etc/permissions/nrdp.xml
 product/etc/sysconfig/netflix.xml
 vendor/etc/permissions/droidlogic.software.netflix.xml
 
