@@ -49,6 +49,7 @@ user_fault.ko
 amlogic-socinfo.ko
 amlogic-host.ko
 amlogic-led.ko
+leds-sk9822.ko
 amlogic-mdio-g12a.ko
 amlogic-realtek.ko
 stmmac.ko

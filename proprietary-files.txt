@@ -29,6 +29,11 @@ vendor/etc/init/dvb.rc
 vendor/lib/firmware/video/video_ucode.bin
 vendor/lib/firmware/aucpu_fw.bin
 
+## Lights
+vendor/bin/hw/lights_sna
+vendor/etc/init/lights_sna.rc
+vendor/etc/vintf/manifest/lights_sna.xml
+
 ## Netflix
 product/etc/sysconfig/netflix.xml
 vendor/etc/permissions/droidlogic.software.netflix.xml
