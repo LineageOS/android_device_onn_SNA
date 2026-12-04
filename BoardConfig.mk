@@ -3,22 +3,22 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-DEVICE_PATH := device/amlogic/ohm
+DEVICE_PATH := device/onn/SNA
 
 ## Bluetooth
 BOARD_HAVE_BLUETOOTH := true
 
 ## Bootloader
-TARGET_BOOTLOADER_BOARD_NAME := ohm
+TARGET_BOOTLOADER_BOARD_NAME := jarvis
 
 ## DTB
-TARGET_DTB_NAME := sc2_s905x4_ah212_drm
+TARGET_DTB_NAME := sc2_s905x4_sna
 TARGET_DTBO_NAME := android_overlay_dt
 BOARD_KERNEL_SEPARATED_DTBO := true
 
 ## Kernel
-TARGET_KERNEL_PLATFORM_TARGET := ohm
-TARGET_KERNEL_SOURCE := vendor/amlogic/ohm-build
+TARGET_KERNEL_PLATFORM_TARGET := SNA
+TARGET_KERNEL_SOURCE := vendor/onn/SNA-build
 BOARD_VENDOR_KERNEL_MODULES_LOAD := $(strip $(shell cat $(DEVICE_PATH)/vendor_dlkm.modules.load))
 BOOT_KERNEL_MODULES := $(strip $(shell cat $(DEVICE_PATH)/vendor_boot.modules.load))
 BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(BOOT_KERNEL_MODULES)
@@ -42,4 +42,4 @@ WPA_SUPPLICANT_VERSION := VER_0_8_X
 include device/amlogic/ne-common/BoardConfigCommon.mk
 
 ## Include the proprietary BoardConfig makefile
-include vendor/amlogic/ohm/BoardConfigVendor.mk
+include vendor/onn/SNA/BoardConfigVendor.mk
